@@ -1,0 +1,32 @@
+# Gizli ortam değişkenleri ve API anahtarları (ASLA depoya eklenmez)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Python derleme ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Yerel kullanıcı veritabanı, önbellek ve türetilen ikili indeksler
+veri/*.db
+veri/*.sqlite*
+veri/rota_onbellek.json
+veri/vektor_indeksi/*.pkl
+
+# Yerel ders materyali / geçici dosyalar
+*.pdf
+*.log
+
+# IDE ve İşletim Sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,641 @@
+{
+  "sehir": "Kocaeli / İzmit",
+  "bolge": "İzmit Merkez, Kültür Tepesi ve SEKA Sahil Hattı",
+  "veri_kaynagi": "OpenStreetMap, Kocaeli İl Kültür ve Turizm Müdürlüğü, İzmit Yaya Matrisi",
+  "merkez_koordinat": {
+    "lat": 40.7634,
+    "lon": 29.9201
+  },
+  "baslangic_noktalari": [
+    {
+      "id": "eski_gar",
+      "ad": "İzmit Eski Gar",
+      "kisa_ad": "Eski Gar",
+      "adres": "Kozluk Mah., İstasyon Cad., İzmit / Kocaeli",
+      "lat": 40.7615,
+      "lon": 29.9182,
+      "es_anlamlilar": ["eski gar", "izmit eski gar", "tarihi gar", "eski tren garı", "gar"]
+    },
+    {
+      "id": "izmit_yht_gari",
+      "ad": "İzmit YHT Tren Garı",
+      "kisa_ad": "YHT Garı",
+      "adres": "Kozluk Mah., Demiryolu Cad., İzmit / Kocaeli",
+      "lat": 40.7604,
+      "lon": 29.9195,
+      "es_anlamlilar": ["yht garı", "izmit garı", "tren garı", "izmit tren garı", "yeni gar"]
+    },
+    {
+      "id": "kent_meydani",
+      "ad": "İzmit Kent Meydanı",
+      "kisa_ad": "Kent Meydanı",
+      "adres": "Karabaş Mah., Cumhuriyet Bulvarı, İzmit / Kocaeli",
+      "lat": 40.7623,
+      "lon": 29.9301,
+      "es_anlamlilar": ["kent meydanı", "belediye", "kocaeli büyükşehir", "anıtpark"]
+    },
+    {
+      "id": "fethiye_caddesi_otel",
+      "ad": "Fethiye Caddesi (Merkez Konaklama)",
+      "kisa_ad": "Fethiye Caddesi",
+      "adres": "Ömerağa Mah., Fethiye Cad., İzmit / Kocaeli",
+      "lat": 40.7646,
+      "lon": 29.9261,
+      "es_anlamlilar": ["fethiye caddesi", "otel", "merkez otel", "çarşı", "izmit merkez", "konaklama"]
+    },
+    {
+      "id": "seka_park_giris",
+      "ad": "SEKA Park Girişi",
+      "kisa_ad": "SEKA Park Girişi",
+      "adres": "Kozluk Mah., Oramiral Salim Dervişoğlu Cad., İzmit / Kocaeli",
+      "lat": 40.7602,
+      "lon": 29.9108,
+      "es_anlamlilar": ["seka girişi", "seka park girişi", "sekapark girişi", "seka"]
+    },
+    {
+      "id": "marina_iskele",
+      "ad": "İzmit Marina İskelesi",
+      "kisa_ad": "İzmit Marina",
+      "adres": "Kozluk Mah., Sahil Yolu, İzmit / Kocaeli",
+      "lat": 40.7582,
+      "lon": 29.9225,
+      "es_anlamlilar": ["marina", "izmit marina", "vapur iskelesi", "sahil iskele"]
+    }
+  ],
+  "gezilecek_yerler": [
+    {
+      "id": "arkeoloji_muzesi",
+      "ad": "Arkeoloji Müzesi",
+      "tam_ad": "Kocaeli Arkeoloji ve Etnografya Müzesi",
+      "kategori": "müze",
+      "ilgi_alanlari": ["müze", "tarihi yapı", "kültür", "arkeoloji"],
+      "lat": 40.7618,
+      "lon": 29.9206,
+      "adres": "Kozluk Mah., İstasyon Cad. No:1, İzmit",
+      "acilis_saati": {
+        "pazartesi": null,
+        "sali": ["09:00", "17:00"],
+        "carsamba": ["09:00", "17:00"],
+        "persembe": ["09:00", "17:00"],
+        "cuma": ["09:00", "17:00"],
+        "cumartesi": ["09:00", "17:00"],
+        "pazar": ["09:00", "17:00"]
+      },
+      "acilis_notu": "Salı-Pazar 09:00-17:00 arası açık, Pazartesi kapalı.",
+      "oncelik": 10,
+      "kisa_ozet": "Tarihi İzmit Gar binasında yer alan müze, antik Nikomedia döneminden Roma ve Bizans eserlerini sergiler."
+    },
+    {
+      "id": "seka_kagit_muzesi",
+      "ad": "Seka Kağıt Müzesi",
+      "tam_ad": "SEKA Mehmet Ali Kağıtçı Kağıt Müzesi",
+      "kategori": "müze",
+      "ilgi_alanlari": ["müze", "tarihi yapı", "sanayi mirası", "kültür"],
+      "lat": 40.7606,
+      "lon": 29.9082,
+      "adres": "Kozluk Mah., Mehmet Ali Kağıtçı Sk. No:77, İzmit",
+      "acilis_saati": {
+        "pazartesi": null,
+        "sali": ["09:00", "17:30"],
+        "carsamba": ["09:00", "17:30"],
+        "persembe": ["09:00", "17:30"],
+        "cuma": ["09:00", "17:30"],
+        "cumartesi": ["09:00", "17:30"],
+        "pazar": ["09:00", "17:30"]
+      },
+      "acilis_notu": "Salı-Pazar 09:00-17:30 arası açık, Pazartesi kapalı.",
+      "oncelik": 10,
+      "kisa_ozet": "Cumhuriyet döneminin ilk kağıt fabrikası SEKA'nın dönüştürülmesiyle kurulan Avrupa'nın en büyük kağıt müzesidir."
+    },
+    {
+      "id": "saat_kulesi",
+      "ad": "Saat Kulesi",
+      "tam_ad": "İzmit Saat Kulesi",
+      "kategori": "anıt_ve_saat_kulesi",
+      "ilgi_alanlari": ["tarihi yapı", "anıt", "manzara", "mimari"],
+      "lat": 40.7634,
+      "lon": 29.9201,
+      "adres": "Kemalpaşa Mah., Saray Yokuşu, İzmit",
+      "acilis_saati": {
+        "pazartesi": ["00:00", "23:59"],
+        "sali": ["00:00", "23:59"],
+        "carsamba": ["00:00", "23:59"],
+        "persembe": ["00:00", "23:59"],
+        "cuma": ["00:00", "23:59"],
+        "cumartesi": ["00:00", "23:59"],
+        "pazar": ["00:00", "23:59"]
+      },
+      "acilis_notu": "Açık alan anıtı; 7/24 ziyaret edilebilir.",
+      "oncelik": 10,
+      "kisa_ozet": "1902 yılında II. Abdülhamid'in tahta çıkışının 25. yılı anısına neoklasik tarzda inşa edilen İzmit'in simge yapısıdır."
+    },
+    {
+      "id": "fevziye_camii",
+      "ad": "Fevziye Camii",
+      "tam_ad": "Tarihi Fevziye Camii",
+      "kategori": "cami",
+      "ilgi_alanlari": ["cami", "tarihi yapı", "mimari"],
+      "lat": 40.7647,
+      "lon": 29.9284,
+      "adres": "Tepecik Mah., Fevziye Parkı, İzmit",
+      "acilis_saati": {
+        "pazartesi": ["05:30", "22:00"],
+        "sali": ["05:30", "22:00"],
+        "carsamba": ["05:30", "22:00"],
+        "persembe": ["05:30", "22:00"],
+        "cuma": ["05:30", "22:00"],
+        "cumartesi": ["05:30", "22:00"],
+        "pazar": ["05:30", "22:00"]
+      },
+      "acilis_notu": "Her gün 05:30-22:00 arası ziyarete ve ibadete açık.",
+      "oncelik": 9,
+      "kisa_ozet": "İlk olarak 1570'lerde Mimar Sinan tarafından Mehmet Bey adına inşa edilen, İzmit merkezinin kalbindeki tarihi camidir."
+    },
+    {
+      "id": "sirri_pasa_konagi",
+      "ad": "Sırrı Paşa Konağı",
+      "tam_ad": "Tarihi Sırrı Paşa Konağı",
+      "kategori": "konak_ve_köşk",
+      "ilgi_alanlari": ["tarihi yapı", "konak", "mimari", "kültür"],
+      "lat": 40.7671,
+      "lon": 29.9225,
+      "adres": "Hacı Hasan Mah., Sırrı Paşa Cad., İzmit",
+      "acilis_saati": {
+        "pazartesi": null,
+        "sali": ["09:00", "17:00"],
+        "carsamba": ["09:00", "17:00"],
+        "persembe": ["09:00", "17:00"],
+        "cuma": ["09:00", "17:00"],
+        "cumartesi": ["09:00", "17:00"],
+        "pazar": ["09:00", "17:00"]
+      },
+      "acilis_notu": "Salı-Pazar 09:00-17:00 arası açık, Pazartesi kapalı.",
+      "oncelik": 9,
+      "kisa_ozet": "19. yüzyıl sonunda İzmit Mutasarrıfı Sırrı Paşa tarafından yaptırılan, kalemişi süslemeli görkemli Osmanlı konağıdır."
+    },
+    {
+      "id": "kasri_humayun",
+      "ad": "Kasr-ı Hümayun",
+      "tam_ad": "Kasr-ı Hümayun Saray Müzesi (Av Köşkü)",
+      "kategori": "konak_ve_köşk",
+      "ilgi_alanlari": ["müze", "tarihi yapı", "konak", "saray"],
+      "lat": 40.7642,
+      "lon": 29.9207,
+      "adres": "Kemalpaşa Mah., Saray Yokuşu Sk. No:2, İzmit",
+      "acilis_saati": {
+        "pazartesi": null,
+        "sali": ["09:00", "17:00"],
+        "carsamba": ["09:00", "17:00"],
+        "persembe": ["09:00", "17:00"],
+        "cuma": ["09:00", "17:00"],
+        "cumartesi": ["09:00", "17:00"],
+        "pazar": ["09:00", "17:00"]
+      },
+      "acilis_notu": "Salı-Pazar 09:00-17:00 arası açık, Pazartesi kapalı.",
+      "oncelik": 10,
+      "kisa_ozet": "Sultan Abdülaziz döneminde Garabet Balyan'a yaptırılan, İstanbul dışındaki tek Osmanlı saray müzesi ve Atatürk'ün 1923 basın toplantısına ev sahipliği yapan yapıdır."
+    },
+    {
+      "id": "gayret_gemi_muzesi",
+      "ad": "Gayret Gemi Müzesi",
+      "tam_ad": "TCG Gayret Gemi Müzesi ve Hızırreis Denizaltısı",
+      "kategori": "müze",
+      "ilgi_alanlari": ["müze", "sahil", "denizcilik", "tarihi yapı"],
+      "lat": 40.7586,
+      "lon": 29.9154,
+      "adres": "Kozluk Mah., İzmit Sahil Şeridi, İzmit",
+      "acilis_saati": {
+        "pazartesi": null,
+        "sali": ["09:00", "17:00"],
+        "carsamba": ["09:00", "17:00"],
+        "persembe": ["09:00", "17:00"],
+        "cuma": ["09:00", "17:00"],
+        "cumartesi": ["09:00", "17:00"],
+        "pazar": ["09:00", "17:00"]
+      },
+      "acilis_notu": "Salı-Pazar 09:00-17:00 arası açık, Pazartesi kapalı.",
+      "oncelik": 8,
+      "kisa_ozet": "Türkiye'nin ilk savaş gemisi müzesi olan TCG Gayret muhribi ve TCG Hızırreis denizaltısı İzmit sahilinde gezilebilir."
+    },
+    {
+      "id": "kocaeli_bilim_merkezi",
+      "ad": "Kocaeli Bilim Merkezi",
+      "tam_ad": "Kocaeli Bilim Merkezi (SEKA)",
+      "kategori": "müze",
+      "ilgi_alanlari": ["müze", "bilim", "aile", "kültür"],
+      "lat": 40.7604,
+      "lon": 29.9094,
+      "adres": "Kozluk Mah., Mehmet Ali Kağıtçı Sk. No:77, İzmit",
+      "acilis_saati": {
+        "pazartesi": null,
+        "sali": ["09:00", "17:30"],
+        "carsamba": ["09:00", "17:30"],
+        "persembe": ["09:00", "17:30"],
+        "cuma": ["09:00", "17:30"],
+        "cumartesi": ["09:00", "17:30"],
+        "pazar": ["09:00", "17:30"]
+      },
+      "acilis_notu": "Salı-Pazar 09:00-17:30 arası açık, Pazartesi kapalı.",
+      "oncelik": 8,
+      "kisa_ozet": "TÜBİTAK ve Kocaeli Büyükşehir Belediyesi iş birliğiyle kurulan, 200'den fazla deney düzeneğine sahip etkileşimli bilim merkezidir."
+    },
+    {
+      "id": "seka_park",
+      "ad": "SEKA Park",
+      "tam_ad": "SEKA Park Sahil Alanı",
+      "kategori": "park_ve_sahil",
+      "ilgi_alanlari": ["park", "sahil", "doğa", "manzara", "yürüyüş"],
+      "lat": 40.7595,
+      "lon": 29.9055,
+      "adres": "Kozluk Mah., Oramiral Salim Dervişoğlu Cad., İzmit",
+      "acilis_saati": {
+        "pazartesi": ["00:00", "23:59"],
+        "sali": ["00:00", "23:59"],
+        "carsamba": ["00:00", "23:59"],
+        "persembe": ["00:00", "23:59"],
+        "cuma": ["00:00", "23:59"],
+        "cumartesi": ["00:00", "23:59"],
+        "pazar": ["00:00", "23:59"]
+      },
+      "acilis_notu": "Açık park alanı; 7/24 açık.",
+      "oncelik": 9,
+      "kisa_ozet": "Eski SEKA fabrikasının 580 dönümlük sahil arazisinde kurulan, körfez manzaralı yürüyüş yolları ve yeşil alanlarıyla ünlü park."
+    },
+    {
+      "id": "pertev_pasa_camii",
+      "ad": "Pertev Mehmet Paşa Camii",
+      "tam_ad": "Pertev Mehmet Paşa (Yeni Cuma) Camii",
+      "kategori": "cami",
+      "ilgi_alanlari": ["cami", "tarihi yapı", "mimari"],
+      "lat": 40.7636,
+      "lon": 29.9327,
+      "adres": "Karabaş Mah., Yeni Cuma Parkı, İzmit",
+      "acilis_saati": {
+        "pazartesi": ["05:30", "22:00"],
+        "sali": ["05:30", "22:00"],
+        "carsamba": ["05:30", "22:00"],
+        "persembe": ["05:30", "22:00"],
+        "cuma": ["05:30", "22:00"],
+        "cumartesi": ["05:30", "22:00"],
+        "pazar": ["05:30", "22:00"]
+      },
+      "acilis_notu": "Her gün 05:30-22:00 arası açık.",
+      "oncelik": 8,
+      "kisa_ozet": "1579 yılında Mimar Sinan tarafından inşa edilen, tek kubbeli klasik Osmanlı mimarisinin İzmit'teki en seçkin örneğidir."
+    },
+    {
+      "id": "orhan_gazi_camii",
+      "ad": "Orhan Gazi Camii",
+      "tam_ad": "Orhan Gazi (Süleyman Paşa) Camii",
+      "kategori": "cami",
+      "ilgi_alanlari": ["cami", "tarihi yapı", "mimari"],
+      "lat": 40.7695,
+      "lon": 29.9261,
+      "adres": "Orhan Mah., Medrese Sk., İzmit",
+      "acilis_saati": null,
+      "acilis_notu": "OpenStreetMap'te açılış saati kayıtlı değil.",
+      "oncelik": 7,
+      "kisa_ozet": "İzmit'in fethinin ardından 1333 yılında inşa edilen, kılıçla hutbe okuma geleneğinin yaşatıldığı kentin en eski Osmanlı camisidir."
+    },
+    {
+      "id": "kapanca_sokak",
+      "ad": "Kapanca Sokak",
+      "tam_ad": "Tarihi Kapanca Sokak Evleri",
+      "kategori": "tarihi_yapı",
+      "ilgi_alanlari": ["tarihi yapı", "mimari", "fotoğraf", "kültür"],
+      "lat": 40.7678,
+      "lon": 29.9234,
+      "adres": "Akçakoca Mah., Kapanca Sk., İzmit",
+      "acilis_saati": {
+        "pazartesi": ["00:00", "23:59"],
+        "sali": ["00:00", "23:59"],
+        "carsamba": ["00:00", "23:59"],
+        "persembe": ["00:00", "23:59"],
+        "cuma": ["00:00", "23:59"],
+        "cumartesi": ["00:00", "23:59"],
+        "pazar": ["00:00", "23:59"]
+      },
+      "acilis_notu": "Tarihi sokak; dış mekan 7/24 gezilebilir.",
+      "oncelik": 8,
+      "kisa_ozet": "19. yüzyıl sivil Osmanlı mimarisini koruyan, restore edilmiş ahşap cumbalı konakların sıralandığı kentsel sit alanıdır."
+    },
+    {
+      "id": "ataturk_redif_muzesi",
+      "ad": "Atatürk ve Redif Müzesi",
+      "tam_ad": "Atatürk ve Redif Müzesi (Tarihi Redif Dairesi)",
+      "kategori": "konak_ve_köşk",
+      "ilgi_alanlari": ["müze", "tarihi yapı", "konak"],
+      "lat": 40.7655,
+      "lon": 29.9216,
+      "adres": "Kemalpaşa Mah., Kültür Tepesi Yanı, İzmit",
+      "acilis_saati": null,
+      "acilis_notu": "OpenStreetMap'te açılış saati kayıtlı değil.",
+      "oncelik": 7,
+      "kisa_ozet": "Sultan Abdülaziz döneminden kalan ve Kurtuluş Savaşı dönemine ait belgeleri barındıran tarihi Redif Dairesi binasıdır."
+    },
+    {
+      "id": "kultur_tepesi",
+      "ad": "Kültür Tepesi",
+      "tam_ad": "Kültür Tepesi ve Atatürk Anıtı",
+      "kategori": "anıt_ve_saat_kulesi",
+      "ilgi_alanlari": ["park", "anıt", "manzara", "tarihi yapı"],
+      "lat": 40.7639,
+      "lon": 29.9204,
+      "adres": "Kemalpaşa Mah., Kültür Tepesi, İzmit",
+      "acilis_saati": {
+        "pazartesi": ["00:00", "23:59"],
+        "sali": ["00:00", "23:59"],
+        "carsamba": ["00:00", "23:59"],
+        "persembe": ["00:00", "23:59"],
+        "cuma": ["00:00", "23:59"],
+        "cumartesi": ["00:00", "23:59"],
+        "pazar": ["00:00", "23:59"]
+      },
+      "acilis_notu": "Açık park ve seyir alanı; 7/24 açık.",
+      "oncelik": 7,
+      "kisa_ozet": "Saat Kulesi ile Kasr-ı Hümayun arasında uzanan, İzmit Körfezi manzaralı şelaleli tarihi kültür parkıdır."
+    },
+    {
+      "id": "izmit_marina_sahil",
+      "ad": "İzmit Marina ve Sahil",
+      "tam_ad": "İzmit Marina ve Sahil Yürüyüş Yolu",
+      "kategori": "park_ve_sahil",
+      "ilgi_alanlari": ["park", "sahil", "doğa", "manzara", "yürüyüş"],
+      "lat": 40.7583,
+      "lon": 29.9228,
+      "adres": "Kozluk Mah., Marina Sahil Bandı, İzmit",
+      "acilis_saati": {
+        "pazartesi": ["00:00", "23:59"],
+        "sali": ["00:00", "23:59"],
+        "carsamba": ["00:00", "23:59"],
+        "persembe": ["00:00", "23:59"],
+        "cuma": ["00:00", "23:59"],
+        "cumartesi": ["00:00", "23:59"],
+        "pazar": ["00:00", "23:59"]
+      },
+      "acilis_notu": "Açık sahil bandı; 7/24 açık.",
+      "oncelik": 8,
+      "kisa_ozet": "Balıkçı tekneleri, deniz feneri ve körfez manzaralı yürüyüş bandıyla İzmit'in en keyifli sahil dinlenme noktasıdır."
+    },
+    {
+      "id": "yuruyus_yolu",
+      "ad": "Cumhuriyet Bulvarı Yürüyüş Yolu",
+      "tam_ad": "İzmit Tarihi Çınarlı Yürüyüş Yolu",
+      "kategori": "park_ve_sahil",
+      "ilgi_alanlari": ["park", "yürüyüş", "tarihi yapı", "doğa"],
+      "lat": 40.7644,
+      "lon": 29.9265,
+      "adres": "Ömerağa Mah., Cumhuriyet Bulvarı, İzmit",
+      "acilis_saati": {
+        "pazartesi": ["00:00", "23:59"],
+        "sali": ["00:00", "23:59"],
+        "carsamba": ["00:00", "23:59"],
+        "persembe": ["00:00", "23:59"],
+        "cuma": ["00:00", "23:59"],
+        "cumartesi": ["00:00", "23:59"],
+        "pazar": ["00:00", "23:59"]
+      },
+      "acilis_notu": "Yaya bulvarı; 7/24 açık.",
+      "oncelik": 8,
+      "kisa_ozet": "Eski demiryolu hattı boyunca asırlık çınar ağaçlarının gölgesinde uzanan, İzmit'in simgesel yaya bulvarıdır."
+    },
+    {
+      "id": "izmit_surlari_ickale",
+      "ad": "Nikomedia Surları (İçkale)",
+      "tam_ad": "Antik Nikomedia Surları ve Akçakoca Bey Tepesi",
+      "kategori": "tarihi_yapı",
+      "ilgi_alanlari": ["tarihi yapı", "arkeoloji", "manzara"],
+      "lat": 40.7691,
+      "lon": 29.9219,
+      "adres": "Orhan Mah., İçkale Mevki, İzmit",
+      "acilis_saati": null,
+      "acilis_notu": "OpenStreetMap'te açılış saati kayıtlı değil.",
+      "oncelik": 6,
+      "kisa_ozet": "Roma İmparatorluğu'nun doğu başkentlerinden antik Nikomedia'dan günümüze ulaşan kale ve sur kalıntılarıdır."
+    }
+  ],
+  "yemek_yerleri": [
+    {
+      "id": "lokanta_fevziye_esnaf",
+      "ad": "Fevziye Ev Yemekleri Lokantası",
+      "mutfak": ["ev yemekleri", "türk mutfağı", "çorba", "sulu yemek", "vejetaryen"],
+      "lat": 40.7649,
+      "lon": 29.9278,
+      "adres": "Tepecik Mah., Fevziye Parkı Karşısı, İzmit",
+      "acilis_saati": ["08:00", "20:00"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "Fevziye Camii yakınında günlük zeytinyağlılar, çorba ve geleneksel sulu yemekler sunar."
+    },
+    {
+      "id": "izmit_koftecisi_carsi",
+      "ad": "Tarihi İzmit Köftecisi",
+      "mutfak": ["köfte", "izgara", "türk mutfağı", "et"],
+      "lat": 40.7644,
+      "lon": 29.9271,
+      "adres": "Ömerağa Mah., Fethiye Cad. Yanı, İzmit",
+      "acilis_saati": ["11:00", "21:30"],
+      "fiyat_araligi": "Uygun-Orta",
+      "aciklama": "Yürüyüş Yolu ve Fevziye çevresinde meşhur ızgara köfte ve piyaz servisi yapan klasik lokanta."
+    },
+    {
+      "id": "yuruyus_yolu_kebap",
+      "ad": "Çınaraltı Kebap ve Pide Salonu",
+      "mutfak": ["kebap", "pide", "lahmacun", "et", "türk mutfağı"],
+      "lat": 40.7642,
+      "lon": 29.9255,
+      "adres": "Ömerağa Mah., Cumhuriyet Bulvarı No:42, İzmit",
+      "acilis_saati": ["11:00", "22:30"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "Çınar ağaçları altındaki Yürüyüş Yolu üzerinde taş fırın pide ve kebap çeşitleri sunar."
+    },
+    {
+      "id": "fethiye_bistro_vejetaryen",
+      "ad": "Fethiye Yeşil Mutfak & Kafe",
+      "mutfak": ["vejetaryen", "salata", "kafe", "zeytinyağlı", "sağlıklı"],
+      "lat": 40.7651,
+      "lon": 29.9258,
+      "adres": "Ömerağa Mah., Fethiye Cad. No:18, İzmit",
+      "acilis_saati": null,
+      "fiyat_araligi": "Orta",
+      "aciklama": "Taze salatalar, zeytinyağlı tabakları ve kahve çeşitleriyle sakin bir öğle molası durağıdır."
+    },
+    {
+      "id": "saat_kulesi_konak_kafe",
+      "ad": "Saray Yokuşu Konak Kafe & Mutfak",
+      "mutfak": ["kafe", "ev yemekleri", "kahvaltı", "tatlı", "vejetaryen"],
+      "lat": 40.7636,
+      "lon": 29.9209,
+      "adres": "Kemalpaşa Mah., Saray Yokuşu, İzmit",
+      "acilis_saati": ["09:00", "22:00"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "Saat Kulesi ve Kasr-ı Hümayun'a birkaç adım mesafede körfez manzaralı kafe ve sıcak yemek noktası."
+    },
+    {
+      "id": "kemalpasa_pide_corba",
+      "ad": "Kemalpaşa Taş Fırın Pide & Çorba",
+      "mutfak": ["pide", "çorba", "türk mutfağı", "esnaf lokantası"],
+      "lat": 40.7629,
+      "lon": 29.9218,
+      "adres": "Kemalpaşa Mah., Cumhuriyet Cad., İzmit",
+      "acilis_saati": ["07:30", "22:00"],
+      "fiyat_araligi": "Uygun",
+      "aciklama": "Eski Gar ve Saat Kulesi arasında hızlı, sıcak çorba ve kıymalı/kaşarlı pide seçenekleri sunar."
+    },
+    {
+      "id": "marina_balik_lokantasi",
+      "ad": "Körfez Marina Balık Lokantası",
+      "mutfak": ["balık", "deniz ürünleri", "meze", "salata"],
+      "lat": 40.7585,
+      "lon": 29.9222,
+      "adres": "Kozluk Mah., İzmit Marina Sahili, İzmit",
+      "acilis_saati": ["11:30", "23:00"],
+      "fiyat_araligi": "Orta-Yüksek",
+      "aciklama": "İzmit Marina kıyısında mevsim balıkları, balık ekmek ve taze deniz mezeleri sunar."
+    },
+    {
+      "id": "marina_sahil_kafe_kofte",
+      "ad": "Marina Kıyı Kafe & Köfte",
+      "mutfak": ["kafe", "köfte", "izgara", "salata"],
+      "lat": 40.7588,
+      "lon": 29.9211,
+      "adres": "Kozluk Mah., Marina İskele Yanı, İzmit",
+      "acilis_saati": ["09:00", "22:30"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "İzmit Marina ve Gayret Gemi Müzesi yakınında sahil manzaralı köfte, salata ve kahve sunar."
+    },
+    {
+      "id": "seka_sahil_restoran",
+      "ad": "SEKA Sahil Restoran",
+      "mutfak": ["türk mutfağı", "balık", "izgara", "kafe", "salata"],
+      "lat": 40.7598,
+      "lon": 29.9089,
+      "adres": "Kozluk Mah., SEKA Park İçi, İzmit",
+      "acilis_saati": ["09:00", "23:00"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "Seka Kağıt Müzesi ve Bilim Merkezi çıkışında deniz kenarında ızgara, balık ve salata menüsü sunar."
+    },
+    {
+      "id": "seka_kagitci_kafe",
+      "ad": "Kağıtçı Kafe & Bistro",
+      "mutfak": ["kafe", "sandviç", "vejetaryen", "tatlı", "kahve"],
+      "lat": 40.7603,
+      "lon": 29.9074,
+      "adres": "Kozluk Mah., SEKA Kültür Alanı, İzmit",
+      "acilis_saati": null,
+      "fiyat_araligi": "Uygun-Orta",
+      "aciklama": "SEKA Park içinde kahve, tost, makarna ve hafif öğle atıştırmalıkları sunan park kafesi."
+    },
+    {
+      "id": "kapanca_tarihi_konak_mutfak",
+      "ad": "Akçakoca Konak Mutfağı",
+      "mutfak": ["ev yemekleri", "türk mutfağı", "mantı", "vejetaryen"],
+      "lat": 40.7674,
+      "lon": 29.9231,
+      "adres": "Akçakoca Mah., Kapanca Sokak Girişi, İzmit",
+      "acilis_saati": ["10:00", "20:00"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "Sırrı Paşa Konağı ve Kapanca Sokak yakınında el açması mantı ve yöresel Kocaeli ev yemekleri sunar."
+    },
+    {
+      "id": "orhan_mahallesi_lokanta",
+      "ad": "Orhan Gazi Yokuşu Ev Mutfağı & Kafe",
+      "mutfak": ["ev yemekleri", "çorba", "kafe", "vejetaryen"],
+      "lat": 40.7688,
+      "lon": 29.9248,
+      "adres": "Orhan Mah., Medrese Çevresi, İzmit",
+      "acilis_saati": ["08:30", "20:00"],
+      "fiyat_araligi": "Uygun",
+      "aciklama": "Orhan Gazi Camii ve Nikomedia Surları yakınında sıcak çorba, ev yemekleri ve çay sunar."
+    },
+    {
+      "id": "yenicuma_kebap_ocakbasi",
+      "ad": "Yeni Cuma Ocakbaşı & Kebap",
+      "mutfak": ["kebap", "izgara", "et", "lahmacun", "türk mutfağı"],
+      "lat": 40.7634,
+      "lon": 29.9318,
+      "adres": "Karabaş Mah., Yeni Cuma Parkı Yanı, İzmit",
+      "acilis_saati": ["11:00", "22:30"],
+      "fiyat_araligi": "Orta",
+      "aciklama": "Pertev Mehmet Paşa Camii ve Kent Meydanı'na yürüme mesafesinde közde kebap ve künefe servisi yapar."
+    },
+    {
+      "id": "izmit_pismaniye_kafe",
+      "ad": "İzmit Çarşı Pişmaniye & Tatlı Evi",
+      "mutfak": ["tatlı", "kafe", "kahve", "pişmaniye"],
+      "lat": 40.7641,
+      "lon": 29.9289,
+      "adres": "Tepecik Mah., Hürriyet Cad., İzmit",
+      "acilis_saati": ["09:00", "21:30"],
+      "fiyat_araligi": "Uygun",
+      "aciklama": "İzmit'in coğrafi işaretli taze çekilmiş pişmaniyesi, Türk kahvesi ve sütlü tatlılarıyla mola durağı."
+    },
+    {
+      "id": "gar_karsisi_lokanta",
+      "ad": "İstasyon Esnaf Lokantası",
+      "mutfak": ["ev yemekleri", "çorba", "köfte", "türk mutfağı"],
+      "lat": 40.7616,
+      "lon": 29.9192,
+      "adres": "Kozluk Mah., İstasyon Cad., İzmit",
+      "acilis_saati": null,
+      "fiyat_araligi": "Uygun",
+      "aciklama": "Eski Gar ve Arkeoloji Müzesi hemen karşısında günlük sıcak ev yemekleri ve kuru fasulye-pilav sunar."
+    }
+  ],
+  "gercek_yurume_matrisi_dk": {
+    "eski_gar": {
+      "eski_gar": 0,
+      "saat_kulesi": 6,
+      "arkeoloji_muzesi": 4,
+      "sirri_pasa_konagi": 10,
+      "seka_kagit_muzesi": 12,
+      "kasri_humayun": 5
+    },
+    "saat_kulesi": {
+      "eski_gar": 6,
+      "saat_kulesi": 0,
+      "arkeoloji_muzesi": 7,
+      "sirri_pasa_konagi": 9,
+      "seka_kagit_muzesi": 15,
+      "kasri_humayun": 4,
+      "fevziye_camii": 7
+    },
+    "arkeoloji_muzesi": {
+      "eski_gar": 4,
+      "saat_kulesi": 7,
+      "arkeoloji_muzesi": 0,
+      "sirri_pasa_konagi": 11,
+      "seka_kagit_muzesi": 9,
+      "kasri_humayun": 6
+    },
+    "sirri_pasa_konagi": {
+      "eski_gar": 10,
+      "saat_kulesi": 9,
+      "arkeoloji_muzesi": 11,
+      "sirri_pasa_konagi": 0,
+      "seka_kagit_muzesi": 19,
+      "kasri_humayun": 7,
+      "fevziye_camii": 8
+    },
+    "seka_kagit_muzesi": {
+      "eski_gar": 12,
+      "saat_kulesi": 15,
+      "arkeoloji_muzesi": 9,
+      "sirri_pasa_konagi": 19,
+      "seka_kagit_muzesi": 0,
+      "kasri_humayun": 15
+    },
+    "kasri_humayun": {
+      "eski_gar": 5,
+      "saat_kulesi": 4,
+      "arkeoloji_muzesi": 6,
+      "sirri_pasa_konagi": 7,
+      "seka_kagit_muzesi": 15,
+      "kasri_humayun": 0
+    },
+    "fevziye_camii": {
+      "saat_kulesi": 7,
+      "sirri_pasa_konagi": 8,
+      "eski_gar": 12
+    }
+  }
+}

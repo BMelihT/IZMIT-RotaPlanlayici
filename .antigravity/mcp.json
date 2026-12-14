@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "izmit-rota-planlayici": {
+      "command": "python",
+      "args": ["mcp_sunucu.py"]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "müze": {
+    "etiket": "Müze",
+    "varsayilan_dk": 75,
+    "min_dk": 30,
+    "max_dk": 150
+  },
+  "konak_ve_köşk": {
+    "etiket": "Konak ve Köşk",
+    "varsayilan_dk": 30,
+    "min_dk": 15,
+    "max_dk": 90
+  },
+  "cami": {
+    "etiket": "Cami",
+    "varsayilan_dk": 20,
+    "min_dk": 10,
+    "max_dk": 60
+  },
+  "anıt_ve_saat_kulesi": {
+    "etiket": "Anıt ve Saat Kulesi",
+    "varsayilan_dk": 15,
+    "min_dk": 10,
+    "max_dk": 45
+  },
+  "tarihi_yapı": {
+    "etiket": "Tarihi Yapı ve Sokak",
+    "varsayilan_dk": 25,
+    "min_dk": 15,
+    "max_dk": 75
+  },
+  "park_ve_sahil": {
+    "etiket": "Park ve Sahil",
+    "varsayilan_dk": 45,
+    "min_dk": 20,
+    "max_dk": 120
+  },
+  "kültür_ve_sanat": {
+    "etiket": "Kültür ve Sanat",
+    "varsayilan_dk": 45,
+    "min_dk": 20,
+    "max_dk": 90
+  },
+  "öğle_yemeği": {
+    "etiket": "Öğle Yemeği",
+    "varsayilan_dk": 60,
+    "min_dk": 30,
+    "max_dk": 120
+  }
+}
